@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "pulbil",
+  "main": "src/worker.ts",
+  "compatibility_date": "2026-09-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": { "directory": "./public", "run_worker_first": ["/api/*", "/config.js"] },
+  "triggers": { "crons": ["5 20 * * *"] }, // 00:05 Baku
+  "observability": { "enabled": true },
+  "env": {
+    // Separate Worker for testing; give it a separate Supabase project
+    "preview": { "triggers": { "crons": [] } }
+  }
+}

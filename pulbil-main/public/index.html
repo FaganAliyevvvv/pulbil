@@ -1,0 +1,34 @@
+<!doctype html><html lang="az"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pul-Bil</title><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap"><style>
+:root{--navy:#172D4D;--green:#16A36A;--bg:#F3F6FA;--line:#E3E9F1;--mute:#64748B}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--navy);font:15px/1.5 Manrope,system-ui,sans-serif;font-variant-numeric:tabular-nums}
+h1,h2{letter-spacing:-.02em;line-height:1.2}h2{font-size:26px;margin:0 0 20px}h3{margin:28px 0 10px}a{color:#0F7A4F;font-weight:600}
+nav{background:var(--navy);position:fixed;inset:0 auto 0 0;width:232px;padding:28px 16px;display:flex;flex-direction:column;gap:4px}
+nav h2{color:#fff;padding:0 12px}nav h2:after{content:"";display:block;width:28px;height:4px;background:var(--green);margin-top:8px}
+nav a{color:#B8C6DA;text-decoration:none;padding:10px 12px;border-radius:8px}nav a:hover,nav a.on{background:#ffffff17;color:#fff}
+nav button{margin-top:auto}main{margin-left:232px;padding:32px;max-width:1500px}
+section{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px;margin-bottom:16px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin-bottom:16px}
+.card{margin:0;color:var(--mute);font-weight:600}.card b{display:block;margin-top:8px;font-size:28px;color:var(--navy);letter-spacing:-.03em}
+.cards .card:first-child{background:var(--navy);color:#B8C6DA;border-color:var(--navy)}.cards .card:first-child b{color:#fff}
+.tbl{padding:4px 16px;overflow-x:auto}table{width:100%;border-collapse:collapse}td,th{padding:13px 10px;text-align:left;white-space:nowrap}
+th{font-size:13px;color:var(--mute);font-weight:600}td{border-top:1px solid var(--line)}tr:hover td{background:#F8FAFC}
+form{display:flex;flex-wrap:wrap;gap:14px;align-items:end}label{display:grid;gap:6px;flex:1 1 180px;font-size:13px;font-weight:600;color:var(--mute)}
+input,select{font:inherit;color:var(--navy);width:100%;height:44px;padding:0 12px;border:1px solid #CBD5E1;border-radius:8px;background:#fff}
+select{flex:2 1 260px;width:auto}#search{max-width:340px;margin-bottom:12px}
+:focus-visible{outline:3px solid #16A36A66;outline-offset:1px}
+button,.actions a{font:600 14px/1 inherit;font-family:inherit;height:44px;padding:0 20px;border:0;border-radius:8px;background:var(--green);color:#fff;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
+button:hover{filter:brightness(.94)}button:disabled{opacity:.5}
+td button{height:32px;padding:0 12px;margin-right:6px;background:#EEF2F7;color:var(--navy)}
+td [data-act=off],td [data-act=reverse]{color:#B42318;background:#FEF0EE}
+nav [data-act=logout]{background:#ffffff17}[data-act=forgot]{background:none;color:var(--mute);width:100%}
+.actions{display:flex;gap:10px;margin-bottom:16px}
+.badge{padding:4px 10px;border-radius:99px;font-size:13px;font-weight:600}.ok{background:#E3F6ED;color:#0B6B45}.part{background:#FFF1DC;color:#9A5300}.no{background:#FEE9E7;color:#B42318}
+.month{display:grid;grid-template-columns:70px 1fr 110px;gap:12px;align-items:center;margin-top:12px}.month span:last-child{text-align:right}.bar{height:10px;background:var(--green);border-radius:9px}
+main.login{margin:0 auto;max-width:420px;padding:8vh 20px}.login h1{font-size:40px;margin:0}.login p{color:var(--mute);margin:4px 0 24px}
+.login form{display:grid}.login label{display:grid}
+.toast{position:fixed;right:16px;bottom:16px;max-width:360px;padding:14px 18px;border-radius:10px;background:var(--navy);color:#fff;z-index:9;box-shadow:0 8px 24px #0003}
+@media(max-width:760px){nav{position:static;width:auto;flex-direction:row;overflow-x:auto;padding:10px;align-items:center}nav h2{margin:0;font-size:18px}nav h2:after{display:none}nav a{white-space:nowrap}nav button{margin:0;flex:none}main{margin:0;padding:16px}}
+</style><div id="app">Yüklənir…</div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="config.js"></script><script src="app.js"></script>
